@@ -10,6 +10,7 @@
 ⛰️ Trekker, cook, café wanderer
 
 🛠️ Exploring: rust
+
 **“Clean code, bold shots, big ideas.”**
 
 <!--
