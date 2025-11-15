@@ -1,4 +1,16 @@
-## Hi there 👋
+## 👋 Hey, I’m Prasenjit  
+### Backend Engineer • Java Dev • Cinematic Soul
+
+🚀 Crafting scalable backend systems with **Java**, **Spring Boot**, **Kafka**, **MySQL**, and **AWS EC2**  
+🔗 Built real-world applications 
+⚙️ Love digging into APIs, distributed systems, and R&D experiments
+
+🎬 Movie buff — *The Dark Knight*, *Schindler’s List*, *Grave of the Fireflies*  
+📸 Into cinematography, storytelling, and visually powerful scenes  
+⛰️ Trekker, cook, café wanderer
+
+🛠️ Exploring: rust
+**“Clean code, bold shots, big ideas.”**
 
 <!--
 **prasenjithiwale/prasenjithiwale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
