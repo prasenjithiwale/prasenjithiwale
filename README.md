@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prasenjith&theme=dark" width="400" />
+  <a href="https://leetcode.com/prasenjith/"><img src="https://leetcard.jacoblin.cool/prasenjith?theme=dark" width="400" /></a>
+</div>
